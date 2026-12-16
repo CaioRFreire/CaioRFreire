@@ -19,8 +19,8 @@ I am a computer engineering student focused on cybersecurity.
 
 ## My certifications 🎓
 - Fluencypass English Language Program
-- Google Cybersecurity Professional Certificate
-- TryHackMe SOC L1
+- Google Cybersecurity Professional Certificate [Activities](https://github.com/CaioRFreire/google-cybersecurity-certificate-activities)
+- TryHackMe SOC L1 [Reports](https://github.com/CaioRFreire/tryhackme-lab-reports)
 
 ## My main tools & technologies 💻
 - Linux
