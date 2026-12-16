@@ -13,7 +13,7 @@ I am a computer engineering student focused on cybersecurity.
 - Building cybersecurity projects and preparing for the CompTIA Security+
 
 ## My projects ⚙️
-- [Wazuh Home SOC Lab](./wazuh-home-soc-lab) 
+- [Wazuh Home SOC Lab](/wazuh-home-soc-lab/) 
 - pfSense Network Firewall Home Lab
 - Active Directory Lab
 
