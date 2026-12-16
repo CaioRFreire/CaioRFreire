@@ -10,7 +10,7 @@ I am a computer engineering student focused on cybersecurity.
 - AI Security
 
 ## I am currently 📚
-- Building cybersecurity projects and studying for the CompTIA Security+
+- Building cybersecurity projects and preparing for the CompTIA Security+
 
 ## My projects ⚙️
 - Wazuh Home SOC Lab
