@@ -13,9 +13,9 @@ I am a computer engineering student focused on cybersecurity.
 - Building cybersecurity projects and preparing for the CompTIA Security+
 
 ## My projects ⚙️
-- [Wazuh Home SOC Lab](github.com/CaioRFreire/wazuh-home-soc-lab)
-- pfSense Network Firewall Home Lab
-- Active Directory Lab
+- [Wazuh Home SOC Lab](https://github.com/CaioRFreire/wazuh-home-soc-lab)
+- [pfSense Network Firewall Home Lab](https://github.com/CaioRFreire/pfsense-firewall-home-lab)
+- [Active Directory Lab](https://github.com/CaioRFreire/active-directory-lab)
 
 ## My certifications 🎓
 - Fluencypass English Language Program
